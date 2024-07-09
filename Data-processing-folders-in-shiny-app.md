@@ -1,4 +1,4 @@
-Suggestion: Creating the three main folders below in the COVID Shiny app
+Suggestion: Creating three main folders below in the COVID Shiny app project folder
  
 * data - Final datasets used by the Shiny app (this folder will contain only the files used by the Shiny app when it runs)
 
